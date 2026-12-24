@@ -1,0 +1,19 @@
+# Node.js dependencies
+**/node_modules/
+**/packages/
+**/server/
+**/web/
+bash.txt
+
+
+
+
+# # Игнорировать всё
+# *
+
+# # Разрешить папку packages
+# !packages/
+# !packages/**
+
+# # Игнорировать служебные файлы Git
+# .gitignore
