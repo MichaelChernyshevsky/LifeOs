@@ -1,0 +1,7 @@
+{
+  "moduleId": "transport",
+  "widgets": [
+    { "id": "transport.vehicles", "title": "Мой транспорт", "description": "Количество добавленных транспортных средств.", "icon": "🚗", "widgetType": "react", "defaultSize": "1x1", "availableSizes": ["1x1", "2x1", "1x2", "2x2"] },
+    { "id": "transport.service", "title": "Обслуживание", "description": "Ближайшее обслуживание по пробегу.", "icon": "🔧", "widgetType": "react", "defaultSize": "1x1", "availableSizes": ["1x1", "2x1", "1x2", "2x2"] }
+  ]
+}

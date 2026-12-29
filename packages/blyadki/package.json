@@ -1,0 +1,15 @@
+{
+  "name": "@lifeos/blyadki",
+  "private": true,
+  "version": "1.0.6",
+  "lifeos": {
+    "entry": "index.tsx",
+    "widgetEntry": "components/BlyadkiWidget.tsx",
+    "runtimeEntry": "runtime/index.js"
+  },
+  "peerDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "*"
+  }
+}

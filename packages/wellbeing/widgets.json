@@ -1,0 +1,69 @@
+{
+  "moduleId": "wellbeing",
+  "widgets": [
+    {
+      "id": "wellbeing.water",
+      "description": "Выпитая вода и прогресс дневной цели.",
+      "entry": "components/WellbeingWidget.tsx",
+      "size": "1x1",
+      "title": "Вода за сегодня",
+      "icon": "💧",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    },
+    {
+      "id": "wellbeing.sleep",
+      "description": "Продолжительность последнего записанного сна.",
+      "entry": "components/WellbeingWidget.tsx",
+      "size": "1x1",
+      "title": "Последний сон",
+      "icon": "🌙",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    },
+    {
+      "id": "wellbeing.weight",
+      "description": "Последнее измерение веса.",
+      "entry": "components/WellbeingWidget.tsx",
+      "size": "1x1",
+      "title": "Последний вес",
+      "icon": "⚖️",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    },
+    {
+      "id": "wellbeing.summary",
+      "description": "Краткая сводка активности и самочувствия.",
+      "entry": "components/WellbeingWidget.tsx",
+      "size": "2x1",
+      "title": "Самочувствие",
+      "icon": "🌿",
+      "widgetType": "react",
+      "defaultSize": "2x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    }
+  ]
+}

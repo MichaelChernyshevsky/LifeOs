@@ -1,0 +1,353 @@
+/* Timer package — дополнительные компоненты */
+
+.timer-section {
+  display: grid;
+  gap: 14px;
+}
+
+.timer-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.timer-section-heading h2,
+.timer-form-heading h3 {
+  margin: 0;
+  font-size:calc(var(--font-scale, 1) * 15px);
+}
+
+.timer-section-heading p {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size:calc(var(--font-scale, 1) * 11px);
+}
+
+.timer-main {
+  width: 100%;
+}
+
+.timer-activity-select {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timer-duration-select {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  color: var(--muted);
+  font-size:calc(var(--font-scale, 1) * 11px);
+}
+
+.timer-display {
+  margin: 26px 0;
+}
+
+.timer-progress {
+  background: conic-gradient(
+    var(--accent) 0%,
+    var(--accent-2) 100%
+  );
+}
+
+.timer-progress strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.timer-controls button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.timer-controls button:disabled,
+.timer-row-actions button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.timer-activity-badge {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+.timer-form {
+  display: grid;
+  gap: 20px;
+  animation: timerWidgetIn .2s ease;
+}
+
+.timer-form-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.timer-field {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-size:calc(var(--font-scale, 1) * 11px);
+}
+
+.timer-field input {
+  width: 100%;
+  min-width: 0;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  outline: none;
+  background: var(--panel-2);
+  color: var(--text);
+}
+
+.timer-field input:focus {
+  border-color: var(--accent);
+}
+
+.timer-appearance-picker {
+  display: grid;
+  gap: 20px;
+}
+
+.timer-picker-section {
+  display: grid;
+  gap: 12px;
+}
+
+.timer-picker-title {
+  color: var(--text);
+  font-size:calc(var(--font-scale, 1) * 12px);
+  font-weight: 650;
+}
+
+.timer-color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+.timer-color-option {
+  width: 29px;
+  height: 29px;
+  padding: 0;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  outline: 2px solid transparent;
+}
+
+.timer-color-option.selected {
+  border-color: var(--panel);
+  outline-color: var(--accent);
+}
+
+.timer-icon-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(46px, 1fr));
+  gap: 8px;
+}
+
+.timer-icon-option {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--panel-2);
+  color: var(--muted);
+}
+
+.timer-icon-option.selected {
+  border: 2px solid var(--activity-color);
+  background: color-mix(in srgb, var(--activity-color) 12%, var(--panel));
+  color: var(--activity-color);
+}
+
+.timer-appearance-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  background: var(--panel-2);
+}
+
+.timer-appearance-preview strong,
+.timer-appearance-preview small {
+  display: block;
+}
+
+.timer-appearance-preview strong {
+  font-size:calc(var(--font-scale, 1) * 12px);
+}
+
+.timer-appearance-preview small {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size:calc(var(--font-scale, 1) * 10px);
+}
+
+.timer-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  padding-top: 15px;
+  border-top: 1px solid var(--line);
+}
+
+.timer-form-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.timer-edit-form {
+  width: 100%;
+  display: grid;
+  gap: 16px;
+}
+
+.timer-activity-info {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 5px;
+}
+
+.timer-activity-info strong {
+  font-size:calc(var(--font-scale, 1) * 12px);
+}
+
+.timer-activity-info small {
+  color: var(--muted);
+  font-size:calc(var(--font-scale, 1) * 10px);
+}
+
+.timer-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.timer-icon-button {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-activity-duration {
+  font-size:calc(var(--font-scale, 1) * 12px);
+  white-space: nowrap;
+}
+
+.timer-statistics-panel {
+  display: grid;
+  gap: 10px;
+}
+
+.timer-statistics-panel .timer-stat-grid {
+  max-width: none;
+  margin: 0;
+}
+
+.timer-history-heading {
+  flex-wrap: wrap;
+}
+
+.timer-history-heading .select-pill {
+  max-width: 220px;
+}
+
+.timer-history .history-row {
+  min-width: 0;
+}
+
+.timer-history .history-row > div {
+  min-width: 0;
+}
+
+.timer-history .history-row > strong {
+  white-space: nowrap;
+}
+
+@keyframes timerWidgetIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 600px) {
+  .timer-main {
+    padding: 20px 12px;
+  }
+
+  .timer-progress {
+    width: 190px;
+    height: 190px;
+  }
+
+  .timer-progress strong {
+    font-size:calc(var(--font-scale, 1) * 32px);
+  }
+
+  .timer-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timer-section-heading {
+    align-items: flex-start;
+  }
+
+  .timer-history-heading {
+    align-items: flex-start;
+  }
+
+  .timer-history-heading .select-pill {
+    width: 100%;
+    max-width: none;
+  }
+
+  .timer-history .history-row {
+    gap: 9px;
+  }
+
+  .timer-history .history-row > strong {
+    font-size:calc(var(--font-scale, 1) * 10px);
+  }
+}
+
+.timer-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:26px;align-items:center;min-height:520px;padding:12px 0 24px}.timer-main{width:100%;max-width:none;margin:0;padding:16px 10px;background:transparent!important;border:0!important;box-shadow:none!important;text-align:center}.timer-progress{width:300px;height:300px;margin:0 auto;padding:10px}.timer-progress>div{gap:10px}.timer-progress strong{font-size:clamp(54px,6vw,76px);letter-spacing:-3px}.timer-progress small{margin:0}.timer-progress .timer-controls{max-width:230px;display:flex;justify-content:center;flex-wrap:wrap;gap:6px}.timer-progress .timer-controls button{padding:7px 10px;font-size:10px}.timer-stat-grid-side{display:grid;grid-template-columns:1fr;gap:12px;max-width:none;margin:0}.timer-stat-grid-side .timer-stat{min-height:112px;align-content:center;padding:20px}.timer-hint{margin-top:20px}.timer-week-chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;min-height:170px;padding-top:10px}.timer-week-chart-column{display:grid;grid-template-rows:1fr auto auto;gap:7px;justify-items:center;min-width:0}.timer-week-chart-track{display:flex;align-items:end;width:100%;max-width:42px;height:112px;border-radius:8px;background:var(--panel-2);overflow:hidden}.timer-week-chart-track i{display:block;width:100%;min-height:3px;border-radius:7px 7px 0 0;background:var(--accent)}.timer-week-chart-column b{font-size:10px;color:var(--muted);text-transform:capitalize}.timer-week-chart-column small{font-size:9px;color:var(--muted)}
+@media(max-width:850px){.timer-layout{grid-template-columns:1fr;gap:20px;min-height:0}.timer-stat-grid-side{grid-template-columns:repeat(3,minmax(0,1fr))}.timer-stat-grid-side .timer-stat{min-height:90px;padding:12px}.timer-progress{width:260px;height:260px}}
+@media(max-width:600px){.timer-layout{padding:0}.timer-stat-grid-side{grid-template-columns:1fr}.timer-progress{width:230px;height:230px}.timer-progress strong{font-size:44px}.timer-week-chart{gap:5px}.timer-week-chart-column small{font-size:8px}}
+
+/* Simple timer display: intentionally no concentric progress rings. */
+.timer-progress{display:block!important;width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;margin:0 auto!important;padding:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;filter:none!important;}
+.timer-progress>div{display:grid!important;justify-items:center;gap:18px!important;width:auto!important;height:auto!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;}
+.timer-progress strong{display:block;font-size:clamp(54px,7vw,78px)!important;letter-spacing:-3px!important;font-weight:650;}
+.timer-progress small{display:block;margin:0;color:var(--muted);font-size:10px;letter-spacing:1px;}
+

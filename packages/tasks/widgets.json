@@ -1,0 +1,41 @@
+{
+  "moduleId": "tasks",
+  "widgets": [
+    {
+      "id": "tasks.today-count",
+      "title": "Задачи на сегодня",
+      "description": "Сколько задач осталось выполнить сегодня.",
+      "icon": "☑",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1"
+      ]
+    },
+    {
+      "id": "tasks.anytime-count",
+      "title": "Когда-нибудь",
+      "description": "Количество задач без назначенной даты.",
+      "icon": "◷",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1"
+      ]
+    },
+    {
+      "id": "tasks.habits-summary",
+      "title": "Статистика привычек",
+      "description": "Количество активных привычек и выполненных сегодня.",
+      "icon": "chart-no-axes-combined",
+      "widgetType": "react",
+      "defaultSize": "2x1",
+      "availableSizes": [
+        "1x1",
+        "2x1"
+      ]
+    }
+  ]
+}

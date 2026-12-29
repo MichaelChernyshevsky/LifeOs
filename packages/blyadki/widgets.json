@@ -1,0 +1,19 @@
+{
+  "moduleId": "blyadki",
+  "widgets": [
+    {
+      "id": "blyadki.summary",
+      "title": "Статистика партнёров и пьянок",
+      "description": "Количество партнёров, периодов учёта и зафиксированных дат.",
+      "icon": "♥",
+      "widgetType": "runtime",
+      "defaultSize": "2x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    }
+  ]
+}

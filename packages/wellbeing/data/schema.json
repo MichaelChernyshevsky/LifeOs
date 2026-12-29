@@ -1,0 +1,11 @@
+{
+  "moduleId": "wellbeing",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos:wellbeing:data:v1",
+      "description": "Water intake, sleep sessions, weight measurements, calendar events and wellbeing settings."
+    }
+  ]
+}

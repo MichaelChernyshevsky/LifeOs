@@ -1,0 +1,11 @@
+import { AppSettingsStore } from "../../core/settings/AppSettings";
+import { getPageStyle } from "../../core/styles/Layout";
+type Props = { theme: "light" | "dark"; onThemeChange: (value: "light" | "dark") => void; darkStyle: import("../../core/settings/AppSettings").DarkStyle; onDarkStyleChange: (value: import("../../core/settings/AppSettings").DarkStyle) => void; fontScale: number; onFontScaleChange: (value: number) => void };
+export function SettingsScreen({ theme, onThemeChange, darkStyle, onDarkStyleChange, fontScale, onFontScaleChange }: Props) {
+  const settings = AppSettingsStore.load();
+  return <div className="dashboard settings-page" style={getPageStyle()}><div className="page-heading"><div><div className="overline">LIFEOS</div><h1>Настройки приложения</h1><p>Внешний вид и поведение рабочего пространства.</p></div></div>
+    <section className="panel settings-section"><h2>Оформление</h2><p>Выбери тему приложения.</p><div className="settings-choice"><button className={theme === "dark" ? "selected" : ""} onClick={() => onThemeChange("dark")}>Тёмная</button><button className={theme === "light" ? "selected" : ""} onClick={() => onThemeChange("light")}>Светлая</button></div>{theme === "dark" && <div className="dark-style-picker"><b>Стиль тёмной темы</b><div>{([{id:"graphite",name:"Графит"},{id:"midnight",name:"Полночь"},{id:"ocean",name:"Океан"},{id:"forest",name:"Лес"},{id:"wine",name:"Бордо"}] as const).map(item=><button type="button" key={item.id} className={darkStyle===item.id?"selected":""} onClick={()=>onDarkStyleChange(item.id)}><i className={`dark-style-swatch ${item.id}`}/><span>{item.name}</span></button>)}</div></div>}
+    <label className="settings-range"><span><b>Размер шрифта</b><output>{Math.round(fontScale * 100)}%</output></span><input type="range" min="80" max="130" step="5" value={Math.round(fontScale * 100)} onChange={e => onFontScaleChange(Number(e.target.value) / 100)}/><small>Масштабируется весь интерфейс относительно стандартного размера.</small></label>
+    <div className="settings-accent"><label htmlFor="lifeos-accent">Акцентный цвет</label><input id="lifeos-accent" type="color" defaultValue={settings.accentColor} onChange={e => AppSettingsStore.save({ accentColor: e.target.value })}/></div>
+    </section></div>;
+}

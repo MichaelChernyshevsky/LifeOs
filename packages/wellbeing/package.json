@@ -1,0 +1,15 @@
+{
+  "name": "lifeos-wellbeing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "lifeos": {
+    "entry": "index.tsx",
+    "widgetEntry": "components/WellbeingWidget.tsx",
+    "runtimeEntry": "runtime/index.js"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}

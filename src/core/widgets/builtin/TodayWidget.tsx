@@ -1,0 +1,1 @@
+export default function TodayWidget() { return <div className="lifeos-builtin-widget"><strong>{new Date().toLocaleDateString("ru-RU", { weekday: "long", day: "numeric", month: "long" })}</strong><span>Ваш день начинается здесь.</span></div>; }

@@ -1,0 +1,11 @@
+{
+  "moduleId": "transport",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos:transport:data:v1",
+      "description": "Vehicles, odometer entries, maintenance history and next-service mileage."
+    }
+  ]
+}

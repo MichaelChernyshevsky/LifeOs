@@ -1,0 +1,41 @@
+{
+  "id": "notion",
+  "name": "Notion",
+  "description": "Страницы, блочный редактор и базы данных LifeOS.",
+  "icon": "▤",
+  "color": "orange",
+  "version": "1.0.0",
+  "apiVersion": "1",
+  "entry": "index.tsx",
+  "widgetEntry": "components/NotionWidget.tsx",
+  "preinstalled": true,
+  "widgets": [
+    {
+      "id": "notion.pages-count",
+      "name": "Количество страниц",
+      "entry": "index.js"
+    }
+  ],
+  "permissions": [
+    "dashboard.widgets",
+    "storage"
+  ],
+  "capabilities": {
+    "backup": {
+      "export": "exportData",
+      "import": "importData"
+    },
+    "data": {
+      "clear": "clearData"
+    },
+    "server": {
+      "save": "saveToServer",
+      "load": "loadFromServer",
+      "delete": "deleteFromServer",
+      "sync": "synchronize"
+    }
+  },
+  "pageLayout": {
+    "inset": "none"
+  }
+}

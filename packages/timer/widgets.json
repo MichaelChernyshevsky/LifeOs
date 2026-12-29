@@ -1,0 +1,32 @@
+{
+  "moduleId": "timer",
+  "widgets": [
+    {
+      "id": "timer.focus-today",
+      "title": "Время фокуса сегодня",
+      "description": "Суммарное время завершённых сессий за сегодня.",
+      "icon": "◷",
+      "widgetType": "runtime",
+      "defaultSize": "1x1",
+      "availableSizes": ["1x1", "2x1", "1x2", "2x2"]
+    },
+    {
+      "id": "timer.sessions-today",
+      "title": "Сессий сегодня",
+      "description": "Количество завершённых сессий за сегодня.",
+      "icon": "✓",
+      "widgetType": "runtime",
+      "defaultSize": "1x1",
+      "availableSizes": ["1x1", "2x1", "1x2", "2x2"]
+    },
+    {
+      "id": "timer.total-focus",
+      "title": "Всего времени фокуса",
+      "description": "Суммарная длительность всех завершённых сессий.",
+      "icon": "◴",
+      "widgetType": "runtime",
+      "defaultSize": "2x1",
+      "availableSizes": ["1x1", "2x1", "1x2", "2x2"]
+    }
+  ]
+}

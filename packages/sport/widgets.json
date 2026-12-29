@@ -1,0 +1,47 @@
+{
+  "moduleId": "sport",
+  "widgets": [
+    {
+      "id": "sport.workouts-week",
+      "title": "Тренировки за неделю",
+      "description": "Количество тренировок за последние 7 дней.",
+      "icon": "🏃",
+      "widgetType": "runtime",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    },
+    {
+      "id": "sport.distance-total",
+      "title": "Общая дистанция",
+      "description": "Суммарная дистанция всех тренировок.",
+      "icon": "↗",
+      "widgetType": "runtime",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    },
+    {
+      "id": "sport.duration-total",
+      "title": "Время тренировок",
+      "description": "Суммарная продолжительность тренировок.",
+      "icon": "◷",
+      "widgetType": "runtime",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    }
+  ]
+}

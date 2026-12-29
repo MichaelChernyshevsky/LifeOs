@@ -1,0 +1,10 @@
+{
+  "moduleId": "blyadki",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos.blyadki.data"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "moduleId": "economy",
+  "widgets": [
+    {
+      "id": "economy.balance-month",
+      "description": "Разница между доходами и расходами за текущий месяц.",
+      "entry": "components/EconomyWidget.tsx",
+      "size": "1x1",
+      "title": "Баланс за месяц",
+      "icon": "💰",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    },
+    {
+      "id": "economy.expenses-month",
+      "description": "Сумма расходов за текущий месяц.",
+      "entry": "components/EconomyWidget.tsx",
+      "size": "1x1",
+      "title": "Расходы за месяц",
+      "icon": "💰",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    },
+    {
+      "id": "economy.income-month",
+      "description": "Сумма доходов за текущий месяц.",
+      "entry": "components/EconomyWidget.tsx",
+      "size": "1x1",
+      "title": "Доходы за месяц",
+      "icon": "💰",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ]
+    }
+  ]
+}

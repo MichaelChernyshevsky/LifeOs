@@ -1,0 +1,7 @@
+{
+  "moduleId": "notion",
+  "widgets": [
+    { "id": "notion.pages-count", "title": "Страницы", "description": "Количество созданных страниц Notion.", "icon": "▤", "widgetType": "runtime", "defaultSize": "1x1", "availableSizes": ["1x1", "2x1"] },
+    { "id": "notion.quick-note", "title": "Быстрая заметка", "description": "Компактный редактор заметки прямо на главном экране.", "icon": "✎", "widgetType": "runtime", "defaultSize": "2x1", "availableSizes": ["2x1", "2x2"] }
+  ]
+}

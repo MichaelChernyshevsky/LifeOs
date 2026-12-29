@@ -1,0 +1,10 @@
+{
+  "moduleId": "sport",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos.sport.data"
+    }
+  ]
+}

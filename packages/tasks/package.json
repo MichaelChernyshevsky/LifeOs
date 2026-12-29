@@ -1,0 +1,14 @@
+{
+  "name": "@lifeos/tasks",
+  "private": true,
+  "version": "1.0.1",
+  "lifeos": {
+    "entry": "index.tsx",
+    "widgetEntry": "components/TasksWidget.tsx"
+  },
+  "peerDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "*"
+  }
+}

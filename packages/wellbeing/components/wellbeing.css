@@ -1,0 +1,76 @@
+
+.wellbeing-page{color:var(--text);min-width:0}
+.wellbeing-overline,.wellbeing-section-head>div>span{font-size:10px;letter-spacing:1.1px;color:var(--muted);font-weight:700}
+.wellbeing-tabs{display:flex;gap:22px;overflow-x:auto;border-bottom:1px solid var(--line);margin:22px 0 20px}
+.wellbeing-tabs button{white-space:nowrap;border:0;background:none;color:var(--muted);padding:12px 2px 11px;font:inherit;cursor:pointer;border-bottom:2px solid transparent}
+.wellbeing-tabs button.active{color:var(--accent);border-bottom-color:var(--accent)}
+.wellbeing-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:16px}
+.wellbeing-kpi,.wellbeing-panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:19px;min-width:0}
+.wellbeing-kpi{display:flex;flex-direction:column;gap:9px}
+.wellbeing-kpi>span{font-size:10px;letter-spacing:.8px;color:var(--muted);font-weight:700}
+.wellbeing-kpi>strong{font-size:27px;letter-spacing:-.7px;font-variant-numeric:tabular-nums}
+.wellbeing-kpi>small,.wellbeing-muted{font-size:12px;color:var(--muted)}
+.wellbeing-progress{height:7px;border-radius:20px;background:var(--panel-2);overflow:hidden}
+.wellbeing-progress i{display:block;height:100%;background:var(--accent);border-radius:20px;transition:width .2s}
+.wellbeing-progress.large{height:10px;margin:12px 0}
+.wellbeing-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.wellbeing-section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}
+.wellbeing-section-head h2{font-size:18px;margin:5px 0 0}
+.wellbeing-link{border:0;background:none;color:var(--accent);cursor:pointer;font:inherit;font-size:12px}
+.wellbeing-water-quick{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}
+.wellbeing-water-quick button,.wellbeing-calendar-nav button{border:1px solid var(--line);background:var(--panel-2);color:var(--text);border-radius:9px;padding:9px 12px;cursor:pointer}
+.wellbeing-history-row{display:flex;align-items:center;gap:11px;padding:11px 0;border-bottom:1px solid var(--line);min-width:0}
+.wellbeing-history-row:last-child{border-bottom:0}
+.wellbeing-history-row>b{font-size:17px;width:24px;text-align:center}
+.wellbeing-history-row>span{flex:1;min-width:0;font-size:13px}
+.wellbeing-history-row small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.wellbeing-history-row>small{white-space:nowrap}
+.wellbeing-delete{border:0;background:transparent;color:var(--muted);font-size:19px;cursor:pointer}
+.wellbeing-water-total{font-size:36px;font-weight:750;letter-spacing:-1px}
+.wellbeing-water-total small{font-size:14px;color:var(--muted)}
+.wellbeing-inline-form,.wellbeing-form,.wellbeing-settings-form{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.wellbeing-inline-form{display:grid;grid-template-columns:1fr 1fr;align-items:end}
+.wellbeing-form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wellbeing-page label{display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:12px;min-width:0}
+.wellbeing-page input,.wellbeing-page select{box-sizing:border-box;width:100%;min-width:0;background:var(--panel-2);border:1px solid var(--line);border-radius:9px;padding:10px 11px;color:var(--text);font:inherit}
+.wellbeing-primary{background:var(--accent);border:0;border-radius:9px;color:white;padding:11px 15px;cursor:pointer;font:inherit}
+.wellbeing-settings-form{display:grid;grid-template-columns:1fr 1fr;padding-top:14px;border-top:1px solid var(--line)}
+.wellbeing-weight-chart{height:150px;display:flex;align-items:end;gap:10px;padding:10px 2px 16px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.wellbeing-weight-chart>div{flex:1;height:100%;display:flex;align-items:center;justify-content:end;flex-direction:column;gap:4px;min-width:0}
+.wellbeing-weight-chart span{display:block;width:min(28px,75%);background:var(--accent);border-radius:5px 5px 2px 2px;min-height:4px}
+.wellbeing-weight-chart b{font-size:10px}.wellbeing-weight-chart small{font-size:9px;color:var(--muted)}
+.wellbeing-calendar-nav{display:flex;gap:6px}
+.wellbeing-calendar{margin:12px 0 16px}
+.wellbeing-weekdays,.wellbeing-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.wellbeing-weekdays{text-align:center;color:var(--muted);font-size:11px;padding-bottom:8px}
+.wellbeing-calendar-day{min-height:68px;border:1px solid var(--line);border-radius:8px;background:var(--panel-2);color:var(--text);display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:7px;cursor:pointer}
+.wellbeing-calendar-day.today{border-color:var(--accent)}
+.wellbeing-calendar-day.selected{background:color-mix(in srgb,var(--accent) 13%,var(--panel));}
+.wellbeing-calendar-day strong{font-size:12px}
+.wellbeing-calendar-day span{font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.wellbeing-legend{display:flex;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin:12px 0 20px}
+.wellbeing-event-form{border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:12px}
+.wellbeing-event-form h3{font-size:14px;margin:0}
+.wellbeing-toolbar{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin-bottom:14px;color:var(--muted);font-size:12px}
+.wellbeing-toolbar select{width:auto}
+.wellbeing-stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wellbeing-stat-grid>div{background:var(--panel-2);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:7px}
+.wellbeing-stat-grid span{font-size:11px;color:var(--muted)}.wellbeing-stat-grid strong{font-size:20px}
+.wellbeing-widget{display:flex;flex-direction:column;gap:8px;padding:12px;color:var(--text);min-width:0}
+.wellbeing-widget>span{font-size:11px;color:var(--muted)}.wellbeing-widget>strong{font-size:25px;letter-spacing:-.5px}.wellbeing-widget>small{font-size:10px;color:var(--muted)}
+@media(max-width:850px){.wellbeing-kpis{grid-template-columns:1fr}.wellbeing-columns{grid-template-columns:1fr}}
+@media(max-width:540px){.wellbeing-tabs{gap:16px}.wellbeing-panel,.wellbeing-kpi{padding:15px}.wellbeing-calendar-day{min-height:54px;padding:5px}.wellbeing-calendar-day span{font-size:10px}.wellbeing-inline-form,.wellbeing-settings-form{grid-template-columns:1fr}.wellbeing-stat-grid{grid-template-columns:1fr 1fr}}
+
+.wellbeing-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.wellbeing-backup-actions{display:flex;gap:8px;flex-wrap:wrap}
+.wellbeing-backup-actions button,.wellbeing-import{border:1px solid var(--line);background:var(--panel-2);color:var(--text);padding:9px 12px;border-radius:9px;cursor:pointer;font:inherit;font-size:12px}
+.wellbeing-import input{display:none}
+@media(max-width:640px){.wellbeing-heading{align-items:flex-start;flex-direction:column}}
+
+/* Tabs use a plain underline only, matching the shared LifeOS navigation. */
+.wellbeing-tabs button{border-radius:0!important;box-shadow:none!important;outline:none}
+.wellbeing-tabs button.active{border-radius:0!important;background:transparent!important}
+.wellbeing-calendar-icons{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.wellbeing-icon{width:15px;height:15px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wellbeing-calendar-icons .wellbeing-icon{width:14px;height:14px;color:var(--accent)}
+.wellbeing-event-icon{display:flex;align-items:center;color:var(--muted)}

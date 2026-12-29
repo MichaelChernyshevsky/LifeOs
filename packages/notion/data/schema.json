@@ -1,0 +1,16 @@
+{
+  "moduleId": "notion",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos:notion:pages"
+    },
+    {
+      "type": "indexedDB",
+      "database": "lifeos-notion",
+      "store": "pages",
+      "keyPath": "id"
+    }
+  ]
+}

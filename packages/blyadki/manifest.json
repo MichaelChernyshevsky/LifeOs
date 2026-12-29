@@ -1,0 +1,41 @@
+{
+  "id": "blyadki",
+  "name": "Блядки",
+  "description": "Личная статистика партнёров по месяцам и годам, а также дат пьянок.",
+  "icon": "♥",
+  "color": "purple",
+  "version": "1.0.6",
+  "apiVersion": "1",
+  "entry": "index.tsx",
+  "widgetEntry": "components/BlyadkiWidget.tsx",
+  "preinstalled": false,
+  "widgets": [
+    {
+      "id": "blyadki.summary",
+      "name": "Статистика Блядки",
+      "entry": "index.js"
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "capabilities": {
+    "backup": {
+      "export": "exportData",
+      "import": "importData"
+    },
+    "data": {
+      "clear": "clearData"
+    },
+    "server": {
+      "save": "saveToServer",
+      "load": "loadFromServer",
+      "delete": "deleteFromServer",
+      "sync": "synchronize"
+    }
+  },
+  "secret": true,
+  "pageLayout": {
+    "inset": "standard"
+  }
+}

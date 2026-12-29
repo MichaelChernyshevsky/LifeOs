@@ -1,0 +1,11 @@
+{
+  "moduleId": "tasks",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos:tasks:data",
+      "description": "Tasks, projects, areas, habits and completion-day history, custom task types, tags, dates, daily/weekly/monthly/yearly recurrence, reminders and subtasks."
+    }
+  ]
+}

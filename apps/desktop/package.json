@@ -1,0 +1,36 @@
+{
+  "name": "@lifeos/desktop",
+  "private": true,
+  "version": "0.1.0",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  },
+  "build": {
+    "appId": "com.lifeos.app",
+    "productName": "LifeOS",
+    "asar": true,
+    "directories": {
+      "output": "../../release"
+    },
+    "files": [
+      "electron/**/*",
+      "dist/**/*",
+      "package.json"
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": ["arm64"]
+        }
+      ],
+      "category": "public.app-category.productivity",
+      "artifactName": "LifeOS-${version}-arm64.${ext}",
+      "identity": null
+    }
+  }
+}

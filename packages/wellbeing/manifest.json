@@ -1,0 +1,93 @@
+{
+  "id": "wellbeing",
+  "name": "Wellbeing",
+  "description": "Здоровье и самочувствие: вода, сон, вес, календарь и статистика.",
+  "icon": "🌿",
+  "color": "green",
+  "version": "1.0.0",
+  "apiVersion": "1",
+  "entry": "index.tsx",
+  "widgetEntry": "components/WellbeingWidget.tsx",
+  "preinstalled": false,
+  "widgets": [
+    {
+      "id": "wellbeing.water",
+      "entry": "components/WellbeingWidget.tsx",
+      "title": "Вода за сегодня",
+      "icon": "💧",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ],
+      "name": "Вода за сегодня"
+    },
+    {
+      "id": "wellbeing.sleep",
+      "entry": "components/WellbeingWidget.tsx",
+      "title": "Последний сон",
+      "icon": "🌙",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ],
+      "name": "Последний сон"
+    },
+    {
+      "id": "wellbeing.weight",
+      "entry": "components/WellbeingWidget.tsx",
+      "title": "Последний вес",
+      "icon": "⚖️",
+      "widgetType": "react",
+      "defaultSize": "1x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ],
+      "name": "Последний вес"
+    },
+    {
+      "id": "wellbeing.summary",
+      "entry": "components/WellbeingWidget.tsx",
+      "title": "Самочувствие",
+      "icon": "🌿",
+      "widgetType": "react",
+      "defaultSize": "2x1",
+      "availableSizes": [
+        "1x1",
+        "2x1",
+        "1x2",
+        "2x2"
+      ],
+      "name": "Самочувствие"
+    }
+  ],
+  "permissions": [],
+  "capabilities": {
+    "backup": {
+      "export": "exportData",
+      "import": "importData"
+    },
+    "data": {
+      "clear": "clearData"
+    },
+    "server": {
+      "save": "saveToServer",
+      "load": "loadFromServer",
+      "delete": "deleteFromServer",
+      "sync": "synchronize"
+    }
+  },
+  "pageLayout": {
+    "inset": "standard"
+  }
+}

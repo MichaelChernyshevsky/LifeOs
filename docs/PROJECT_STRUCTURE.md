@@ -1,0 +1,466 @@
+# Полное дерево проекта LifeOS
+
+В этой карте перечислены все 129 каталогов и 306 файлов канонического архива. `web/` — сохранённая историческая вложенная копия; рабочий исходный код находится в корне (`src/`, `packages/`, `components/`).
+
+- **LifeOS/** — Корень канонического проекта LifeOS: конфигурация, приложения, Core, пакеты и сборка.
+  - **apps/** — Отдельные исполняемые части приложения.
+    - **backend/** — Go backend: HTTP/API, внутренние сервисы и точка запуска.
+      - **cmd/** — Исполняемые точки входа Go.
+        - **server/** — Главный серверный процесс.
+          - `main.go` — Исходный файл Go backend.
+      - **internal/** — Внутренние backend-пакеты, не предназначенные для внешнего импорта.
+      - `go.mod` — Файл конфигурации или вспомогательный ресурс.
+    - **desktop/** — Desktop-приложение на Electron и его конфигурация.
+      - **dist/** — Собранные файлы desktop renderer.
+        - **assets/** — Собранные статические ресурсы desktop renderer.
+          - `backup-BKNlf3Ca.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: v as clearData,T as exportData,m as importData.
+          - `backup-CP2mnx4R.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: A as clearData,g as exportData,p as importData.
+          - `backup-DhCysACm.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: A as clearData,l as exportData,w as importData.
+          - `backup-OFf3cb4l.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: A as clearData,l as exportData,E as importData.
+          - `index--Wpj326t.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+          - `index-CksL6LIu.js` — JavaScript runtime, утилита или конфигурационный модуль.
+        - `index.html` — Файл конфигурации или вспомогательный ресурс.
+      - **electron/** — Electron main/preload и интеграция с ОС.
+        - `main.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+        - `preload.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, main, scripts, devDependencies, build.
+    - **web/** — Отдельная web workspace/оболочка.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, type, scripts, dependencies, devDependencies.
+      - `tsconfig.json` — JSON конфигурация, метаданные или схема данных. Основные поля: extends, include.
+  - **assets/** — Исходные визуальные ресурсы проекта.
+    - `lifeos-icon.png` — Изображение или статический визуальный ресурс.
+  - **components/** — Общие компоненты и глобальные стили приложения.
+    - **styles/** — Глобальная тема, оболочка, сетки, навигация и общие UI стили.
+      - `global.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+  - **dist/** — Результат сборки Vite и каталоги подготовленных артефактов.
+    - **assets/** — Скомпилированные JS/CSS ресурсы web-приложения.
+      - `backup-BKNlf3Ca.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: v as clearData,T as exportData,m as importData.
+      - `backup-CP2mnx4R.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: A as clearData,g as exportData,p as importData.
+      - `backup-DhCysACm.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: A as clearData,l as exportData,w as importData.
+      - `backup-OFf3cb4l.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: A as clearData,l as exportData,E as importData.
+      - `index--Wpj326t.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+      - `index-CksL6LIu.js` — JavaScript runtime, утилита или конфигурационный модуль.
+    - **extensions/** — Собранные ZIP-пакеты (текущий этап не развивает ZIP-инсталлятор).
+      - `blyadki.zip` — Файл конфигурации или вспомогательный ресурс.
+      - `economy.zip` — Файл конфигурации или вспомогательный ресурс.
+      - `notion.zip` — Файл конфигурации или вспомогательный ресурс.
+      - `sport.zip` — Файл конфигурации или вспомогательный ресурс.
+      - `template.zip` — Файл конфигурации или вспомогательный ресурс.
+      - `timer.zip` — Файл конфигурации или вспомогательный ресурс.
+    - `index.html` — Файл конфигурации или вспомогательный ресурс.
+  - **docs/** — Единая документация проекта; документация не размазывается по вложенным папкам.
+    - **history/** — Вспомогательный каталог; назначение определяется содержащимися в нём файлами.
+      - `FIXES_EXTENSION_SOURCE_AND_VIEWPORT_2026-12-25.md` — Документация проекта или пакета.
+      - `FIXES_PACKAGE_LAYOUT_SIDEBAR_2026-12-25.md` — Документация проекта или пакета.
+      - `FIXES_ZIP_RUNTIME_2026-12-25.md` — Документация проекта или пакета.
+      - `REFACTOR_NOTES.md` — Документация проекта или пакета.
+    - `ARCHITECTURE.md` — Архитектурные слои, контракты страниц, виджетов, пакетов, темы и ограничения.
+    - `EXTENSION_RUNTIME.md` — Документация проекта или пакета.
+    - `FILE_REFERENCE.md` — Справочник всех файлов, их назначения и обнаруженных экспортируемых символов.
+    - `PROJECT_STRUCTURE.md` — Полное дерево каталогов проекта с описанием каждой папки и каждого файла.
+  - **electron/** — Корневая Electron конфигурация и интеграция desktop.
+    - `main.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+    - `preload.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+  - **packages/** — Встроенные пакеты LifeOS. Каждый пакет владеет предметной областью и данными.
+    - **blyadki/** — Исходники встроенного пакета blyadki: Скрытый пакет личной статистики.
+      - **components/** — React страницы, виджеты и scoped CSS пакета.
+        - `blyadki.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+        - `BlyadkiModule.tsx` — React/TypeScript UI-компонент или экран.
+        - `BlyadkiPage.tsx` — React/TypeScript UI-компонент или экран.
+        - `BlyadkiWidget.tsx` — React/TypeScript UI-компонент или экран.
+      - **data/** — Схемы и описания хранилища предметных данных пакета.
+        - `schema.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, version, stores.
+      - **runtime/** — Runtime entry для изолированного формата доставки пакета.
+        - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+      - **services/** — Сервисы хранения и серверные адаптеры пакета.
+        - `blyadkiStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: readBlyadkiStorage, writeBlyadkiStorage, clearBlyadkiStorage.
+        - `server.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: saveToServer, loadFromServer, deleteFromServer, synchronize.
+      - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData.
+      - `capabilities.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: exportData, importData, clearData.
+      - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData, saveData, exportData, importData, clearData, PartnerPeriod, PartyRecord, BlyadkiData.
+      - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+      - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: BlyadkiWidget, exportData, importData, clearData.
+      - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities, secret, pageLayout.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, peerDependencies.
+      - `README.md` — Документация проекта или пакета.
+      - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+    - **economy/** — Исходники встроенного пакета economy: Доходы, расходы и категории.
+      - **components/** — React страницы, виджеты и scoped CSS пакета.
+        - `economy.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+        - `EconomyModule.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: EconomyModule.
+        - `EconomyPage.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: EconomyPage.
+        - `EconomyWidget.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: EconomyWidget.
+      - **data/** — Схемы и описания хранилища предметных данных пакета.
+        - `schema.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, version, stores.
+      - **runtime/** — Runtime entry для изолированного формата доставки пакета.
+        - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+      - **services/** — Сервисы хранения и серверные адаптеры пакета.
+        - `economyStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getEconomyData, saveEconomyData, saveTransaction, deleteTransaction, saveCategory, deleteCategory, exportEconomyData, importEconomyData, resetEconomyData, ECONOMY_UPDATED_EVENT.
+        - `server.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: saveToServer, loadFromServer, deleteFromServer, synchronize.
+      - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData, EconomyPackageBackup.
+      - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: FinanceDirection, FinanceCategory, FinanceTransaction, EconomyData, DEFAULT_CATEGORIES.
+      - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: EconomyPage as default, EconomyPage, EconomyWidget, exportData, importData, clearData.
+      - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities, pageLayout.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, version, private, type, lifeos, peerDependencies.
+      - `README.md` — Документация проекта или пакета.
+      - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+    - **notion/** — Исходники встроенного пакета notion: Страницы, редактор и папки.
+      - **components/** — React страницы, виджеты и scoped CSS пакета.
+        - `notion.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+        - `NotionPage.tsx` — UI Notion: рекурсивное дерево папок, создание, перемещение и редактирование страниц.
+        - `NotionWidget.tsx` — React/TypeScript UI-компонент или экран.
+      - **data/** — Схемы и описания хранилища предметных данных пакета.
+        - `schema.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, version, stores.
+      - **runtime/** — Runtime entry для изолированного формата доставки пакета.
+        - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+      - **services/** — Сервисы хранения и серверные адаптеры пакета.
+        - `server.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: saveToServer, loadFromServer, deleteFromServer, synchronize.
+      - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportPackage, importPackage, clearPackage, exportData,importData,clearData.
+      - `data.ts` — Модель NotionNodeKind/NotionPage; getPages, savePage, movePage, deletePage, exportData, importData, clearData.
+      - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: default, default as NotionWidget, exportData,importData,clearData.
+      - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities, pageLayout.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, peerDependencies.
+      - `README.md` — Документация проекта или пакета.
+      - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+    - **sport/** — Исходники встроенного пакета sport: Тренировки, дистанция и длительность.
+      - **components/** — React страницы, виджеты и scoped CSS пакета.
+        - `SportModule.tsx` — React/TypeScript UI-компонент или экран.
+        - `SportPage.tsx` — React/TypeScript UI-компонент или экран.
+        - `SportWidget.tsx` — React/TypeScript UI-компонент или экран.
+      - **data/** — Схемы и описания хранилища предметных данных пакета.
+        - `schema.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, version, stores.
+      - **runtime/** — Runtime entry для изолированного формата доставки пакета.
+        - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+      - **services/** — Сервисы хранения и серверные адаптеры пакета.
+        - `server.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: saveToServer, loadFromServer, deleteFromServer, synchronize.
+        - `sportStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData,
+  saveData,
+  exportData,
+  importData,
+  clearData,
+  DEFAULT_ACTIVITY_TYPES,
+  DEFAULT_WORKOUT_TYPES.
+      - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData, SportPackageBackup.
+      - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData, saveData, exportData, importData, clearData, SportActivityType, SportWorkoutType, SportWorkout, SportData, SportBackupData, DEFAULT_ACTIVITY_TYPES, DEFAULT_WORKOUT_TYPES.
+      - `global.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+      - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: SportWidget, getData,
+  saveData,
+  DEFAULT_ACTIVITY_TYPES,
+  DEFAULT_WORKOUT_TYPES, exportData,
+  importData,
+  clearData.
+      - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities, pageLayout.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, peerDependencies.
+      - `README.md` — Документация проекта или пакета.
+      - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+    - **tasks/** — Исходники встроенного пакета tasks: Планирование задач, проектов и областей.
+      - **components/** — React страницы, виджеты и scoped CSS пакета.
+        - `tasks.css` — Стили пакета Tasks, использующие Core theme variables.
+        - `TasksPage.tsx` — UI Tasks: Inbox/Today/Upcoming/Anytime/Someday/Logbook, проекты, области, приоритеты, даты, повторения, напоминания и чек-листы.
+        - `TasksWidget.tsx` — Виджеты счётчиков задач на сегодня и во входящих.
+      - **data/** — Схемы и описания хранилища предметных данных пакета.
+        - `schema.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, version, stores.
+      - **services/** — Сервисы хранения и серверные адаптеры пакета.
+      - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData.
+      - `data.ts` — Модели LifeTask/TaskProject/TaskArea; getTasksData, saveTasksData, createTask, exportData, importData, clearData.
+      - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: default, default as TasksWidget, exportData, importData, clearData.
+      - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, pageLayout, widgets, permissions, capabilities.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, peerDependencies.
+      - `README.md` — Документация проекта или пакета.
+      - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+    - **template/** — Исходники встроенного пакета template: Шаблон для новых пакетов.
+      - **components/** — React страницы, виджеты и scoped CSS пакета.
+        - `TemplatePage.tsx` — React/TypeScript UI-компонент или экран.
+      - **data/** — Схемы и описания хранилища предметных данных пакета.
+        - `schema.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, version, stores.
+      - **runtime/** — Runtime entry для изолированного формата доставки пакета.
+        - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+      - **services/** — Сервисы хранения и серверные адаптеры пакета.
+        - `server.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: saveToServer, loadFromServer, deleteFromServer, synchronize.
+      - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportPackage, importPackage, clearPackage, exportData,importData,clearData.
+      - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData, saveData, exportData, importData, clearData, TemplateData.
+      - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: default, exportData,importData,clearData.
+      - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, preinstalled, widgets, permissions, capabilities, pageLayout.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, peerDependencies.
+      - `README.md` — Документация проекта или пакета.
+    - **timer/** — Исходники встроенного пакета timer: Таймер и Pomodoro.
+      - **components/** — React страницы, виджеты и scoped CSS пакета.
+        - `TimerModule.tsx` — React/TypeScript UI-компонент или экран.
+        - `TimerPage.tsx` — React/TypeScript UI-компонент или экран.
+        - `TimerWidget.tsx` — React/TypeScript UI-компонент или экран.
+      - **data/** — Схемы и описания хранилища предметных данных пакета.
+        - `schema.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, version, stores.
+      - **runtime/** — Runtime entry для изолированного формата доставки пакета.
+        - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+      - **services/** — Сервисы хранения и серверные адаптеры пакета.
+        - `server.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: saveToServer, loadFromServer, deleteFromServer, synchronize.
+        - `timerStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getTimerSessions, saveTimerSession, getTimerActivities, saveTimerActivities, getPomodoroSettings, savePomodoroSettings, TimerMode, TimerSession, TimerActivity, PomodoroSettings, defaultActivities, defaultPomodoroSettings.
+      - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData, TimerPackageBackup.
+      - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData, saveData, TimerActivity, TimerSession, TimerData, DEFAULT_ACTIVITY_COLOR, DEFAULT_ACTIVITY_ICON.
+      - `global.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+      - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: TimerWidget, exportData,
+  importData,
+  clearData.
+      - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities, pageLayout.
+      - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, peerDependencies.
+      - `README.md` — Документация проекта или пакета.
+      - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+  - **public/** — Публичные статические файлы, копируемые в web build.
+    - `lifeos-icon.png` — Изображение или статический визуальный ресурс.
+  - **scripts/** — Скрипты сборки, проверки и подготовки приложения.
+    - `build-extensions.mjs` — JavaScript runtime, утилита или конфигурационный модуль.
+    - `prepare-desktop.mjs` — JavaScript runtime, утилита или конфигурационный модуль.
+  - **src/** — Основной TypeScript/React исходный код web-клиента.
+    - **app/** — Приложение: App, Sidebar, Workspace и системные экраны.
+      - **screens/** — Страницы Dashboard, Extensions, Profile, Settings, Sync и runtime host.
+        - `DashboardScreen.tsx` — Главная страница, каталог виджетов, превью, выбор размеров, добавление и drag-and-drop.
+        - `DevelopmentWidget.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: DevelopmentWidget.
+        - `ExtensionScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: ExtensionScreen.
+        - `ExtensionsScreen.tsx` — Каталог расширений, поиск, скрытие secret пакетов и управление установленными пакетами.
+        - `ProfileScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: ProfileScreen.
+        - `SettingsScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: SettingsScreen.
+        - `SyncScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: SyncScreen.
+      - `App.tsx` — Корневой state приложения, настройки темы, реестр активных пакетов и переключение источника.
+      - `Extension.ts` — Клиентский тип установленного расширения.
+      - `ProfileCard.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: ProfileCard.
+      - `Sidebar.tsx` — Боковая навигация: установленные пакеты и закреплённые системные разделы.
+      - `Workspace.tsx` — Рабочая область, выбор активной страницы и подключение системных экранов/пакетов.
+    - **contracts/** — Публичные типы и контракты между Core и пакетами.
+      - **package/** — Контракт метаданных и публичного API пакетов.
+        - `PackageDataSchema.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+      - **widget/** — Контракт виджетов и их размеров/описаний.
+        - `WidgetContract.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: WidgetSize, WidgetDefinition.
+      - `index.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+    - **core/** — Общие сервисы приложения, используемые системными экранами и пакетами.
+      - **api/** — Клиентский API к серверу.
+        - `ApiClient.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: serverApi as ApiClient, createPackageServerApi.
+      - **backup/** — Общие сценарии экспорта, импорта и сброса данных.
+        - **Export/** — Экспорт всего приложения или одного пакета.
+          - `ExportApplication.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportApplication.
+          - `ExportPackage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportPackage.
+        - **Import/** — Валидация и восстановление резервных копий.
+          - `ImportApplication.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: importApplication.
+          - `ImportPackage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: importPackage.
+          - `ValidateBackup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: validateBackup.
+        - **Reset/** — Централизованный сброс данных пакетов.
+          - `ResetPackage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: resetPackage.
+        - `BackupManager.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: restoreBackup, createBackup, validateBackup.
+        - `BackupTypes.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: PackageBackupEnvelope, BackupPackage, LifeOSBackup.
+        - `index.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+      - **dashboard/** — Хранение состава Dashboard, порядок и каталог виджетов.
+        - `DashboardManager.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: addDashboardWidget, removeDashboardWidget, reorderDashboardWidget.
+        - `DashboardStore.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: readDashboardWidgets, saveDashboardWidgets, SelectedDashboardWidget, DASHBOARD_STORAGE_KEY.
+        - `widgetRegistry.ts` — Объединённый реестр определений виджетов пакетов.
+      - **data/** — Реестр моделей, схемы и общий DataManager.
+        - `DataManager.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportPackageData, importPackageData, resetPackageData.
+        - `DataSchema.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: isPackageDataSchema, LocalStorageDataStore, IndexedDbDataStore, PackageDataSchema.
+        - `index.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+      - **database/** — Инициализация локальной базы данных.
+        - `Database.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: DatabaseTransaction, Database.
+      - **entities/** — Базовые сущности данных.
+        - `BaseEntity.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: BaseEntity.
+      - **events/** — Внутренняя шина событий.
+        - `EventBus.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: EventHandler, EventBus.
+      - **extensions/** — Обнаружение, валидация, установка и управление пакетами.
+        - **runtime/** — Изолированный runtime для внешних пакетов.
+          - `SandboxedExtensionFrame.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: SandboxedExtensionFrame.
+        - `CapabilityRunner.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: runPackageCapability.
+        - `developmentRegistry.ts` — Автоматическое обнаружение DEV пакетов и их React/widget entry points.
+        - `installedPackages.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: readExtensionZipManifest, installExtensionZip, getInstalledPackage, readInstalledPackage, listInstalledPackages, clearInstalledPackageData, uninstallExtension, InstalledPackage.
+        - `manifest.ts` — Проверка безопасности и корректности manifest.json.
+        - `types.ts` — TypeScript-контракты ExtensionManifest и runtime discovery.
+        - `version.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: comparePackageVersions.
+      - **installation/** — Установочные сценарии пакетов.
+        - `Installation.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: Installation.
+      - **repositories/** — Базовые репозитории доступа к данным.
+        - `Repository.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: Repository.
+      - **server/** — Серверные клиентские интерфейсы.
+        - `ServerApi.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: createPackageServerApi, PackageServerApi, LifeOSServerApi, serverApi.
+      - **settings/** — Настройки приложения и их сохранение.
+        - `AppSettings.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: AppSettings, AppSettingsStore.
+      - **storage/** — Локальное хранилище и адаптеры модулей.
+        - `ModuleStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getModuleStorageSnapshot, setModuleStorageValue, removeModuleStorageValue, clearModuleStorage, ModuleStorage.
+      - **styles/** — Токены, темы, единые размеры и функции расчёта layout.
+        - `global.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+        - `index.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+        - `Layout.ts` — Единые метрики страниц/виджетов; getPageStyle, getWidgetMetrics, getWidgetStyle, getWidgetPreviewStyle.
+        - `Styles.ts` — Доступ к текущим CSS theme variables через Styles.
+        - `Tokens.ts` — Базовые числовые токены радиусов, интервалов и типографики.
+      - **sync/** — Общие типы и сервисы синхронизации.
+        - `BackupManager.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+        - `SyncTypes.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: SyncOperationType, SyncOperationStatus, SyncOperation, SyncEngine.
+      - **ui/** — Повторно используемые базовые UI-компоненты.
+        - `Button.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: Button.
+        - `Card.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: Card.
+        - `index.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+      - **widgets/** — Реестр и управление виджетами Dashboard.
+        - **builtin/** — Встроенные системные виджеты LifeOS.
+          - `TodayWidget.tsx` — React/TypeScript UI-компонент или экран.
+          - `WelcomeWidget.tsx` — React/TypeScript UI-компонент или экран.
+        - `index.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+        - `WidgetManager.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: WidgetManager.
+        - `WidgetRegistry.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: WidgetRegistry, widgetRegistry.
+    - `main.tsx` — Точка входа React: создаёт root, подключает App и глобальные стили.
+    - `vite-env.d.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+  - **web/** — Устаревшая вложенная копия web-проекта из исходного архива; канонические изменения делаются в корне.
+    - **apps/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+      - **backend/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **cmd/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - **server/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+            - `main.go` — Исходный файл Go backend.
+        - **internal/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - `go.mod` — Файл конфигурации или вспомогательный ресурс.
+      - **desktop/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **electron/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `main.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+          - `preload.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+        - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, main, scripts, devDependencies.
+      - **web/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, type, scripts, dependencies, devDependencies.
+        - `tsconfig.json` — JSON конфигурация, метаданные или схема данных. Основные поля: extends, include.
+    - **components/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+      - **styles/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - `global.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+    - **electron/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+      - `main.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+      - `preload.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+    - **packages/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+      - **blyadki/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **components/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `blyadki.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+          - `BlyadkiModule.tsx` — React/TypeScript UI-компонент или экран.
+          - `BlyadkiWidget.tsx` — React/TypeScript UI-компонент или экран.
+        - **runtime/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+        - **services/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `blyadkiStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: readBlyadkiStorage, writeBlyadkiStorage, clearBlyadkiStorage.
+        - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData.
+        - `capabilities.js` — JavaScript runtime, утилита или конфигурационный модуль. Экспортируемые символы: exportData, importData, clearData.
+        - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData, saveData, exportData, importData, clearData, PartnerPeriod, PartyRecord, BlyadkiData.
+        - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+        - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: BlyadkiWidget, exportData, importData, clearData.
+        - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities.
+        - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, dependencies.
+        - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+      - **economy/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **components/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `economy.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+          - `EconomyModule.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: EconomyModule.
+          - `EconomyWidget.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: EconomyWidget.
+        - **runtime/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+        - **services/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `economyStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getEconomyData, saveEconomyData, saveTransaction, deleteTransaction, saveCategory, deleteCategory, exportEconomyData, importEconomyData, resetEconomyData, ECONOMY_UPDATED_EVENT.
+        - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData, EconomyPackageBackup.
+        - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: FinanceDirection, FinanceCategory, FinanceTransaction, EconomyData, DEFAULT_CATEGORIES.
+        - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: EconomyModule as default, EconomyModule, EconomyWidget, exportData, importData, clearData.
+        - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities.
+        - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, version, private, type, lifeos, peerDependencies.
+        - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+      - **sport/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **components/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `SportModule.tsx` — React/TypeScript UI-компонент или экран.
+          - `SportWidget.tsx` — React/TypeScript UI-компонент или экран.
+        - **runtime/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+        - **services/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `sportStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData,
+  saveData,
+  exportData,
+  importData,
+  clearData,
+  DEFAULT_ACTIVITY_TYPES,
+  DEFAULT_WORKOUT_TYPES.
+        - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData, SportPackageBackup.
+        - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData, saveData, exportData, importData, clearData, SportActivityType, SportWorkoutType, SportWorkout, SportData, SportBackupData, DEFAULT_ACTIVITY_TYPES, DEFAULT_WORKOUT_TYPES.
+        - `global.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+        - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: SportWidget, getData,
+  saveData,
+  DEFAULT_ACTIVITY_TYPES,
+  DEFAULT_WORKOUT_TYPES, exportData,
+  importData,
+  clearData.
+        - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities.
+        - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, dependencies.
+        - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+      - **timer/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **components/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `TimerModule.tsx` — React/TypeScript UI-компонент или экран.
+          - `TimerWidget.tsx` — React/TypeScript UI-компонент или экран.
+        - **runtime/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `index.js` — JavaScript runtime, утилита или конфигурационный модуль.
+        - **services/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `timerStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getTimerSessions, saveTimerSession, getTimerActivities, saveTimerActivities, getPomodoroSettings, savePomodoroSettings, TimerMode, TimerSession, TimerActivity, PomodoroSettings, defaultActivities, defaultPomodoroSettings.
+        - `backup.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: exportData, importData, clearData, TimerPackageBackup.
+        - `data.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getData, saveData, TimerActivity, TimerSession, TimerData, DEFAULT_ACTIVITY_COLOR, DEFAULT_ACTIVITY_ICON.
+        - `global.css` — Таблица стилей; пакетные файлы должны использовать scoped-селекторы и переменные темы Core.
+        - `index.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: TimerWidget, exportData,
+  importData,
+  clearData.
+        - `manifest.json` — JSON конфигурация, метаданные или схема данных. Основные поля: id, name, description, icon, color, version, apiVersion, entry, widgetEntry, preinstalled, widgets, permissions, capabilities.
+        - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, private, version, lifeos, dependencies.
+        - `widgets.json` — JSON конфигурация, метаданные или схема данных. Основные поля: moduleId, widgets.
+    - **scripts/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+      - `build-extensions.mjs` — JavaScript runtime, утилита или конфигурационный модуль.
+    - **src/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+      - **app/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **screens/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `DashboardScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: DashboardScreen.
+          - `DevelopmentWidget.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: DevelopmentWidget.
+          - `ExtensionScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: ExtensionScreen.
+          - `ExtensionsScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: ExtensionsScreen.
+          - `ProfileScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: ProfileScreen.
+          - `SyncScreen.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: SyncScreen.
+        - `App.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: App.
+        - `Extension.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: Extension.
+        - `ProfileCard.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: ProfileCard.
+        - `Sidebar.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: Sidebar.
+        - `Workspace.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: Workspace.
+      - **core/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+        - **dashboard/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `widgetRegistry.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: DashboardWidgetSize, DashboardWidgetDefinition, dashboardWidgetRegistry.
+        - **database/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `Database.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: DatabaseTransaction, Database.
+        - **entities/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `BaseEntity.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: BaseEntity.
+        - **events/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `EventBus.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: EventHandler, EventBus.
+        - **extensions/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - **runtime/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+            - `SandboxedExtensionFrame.tsx` — React/TypeScript UI-компонент или экран. Экспортируемые символы: SandboxedExtensionFrame.
+          - `CapabilityRunner.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: runPackageCapability.
+          - `developmentRegistry.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getDevelopmentExtension, getDevelopmentWidget, developmentExtensions, developmentWidgetFiles.
+          - `installedPackages.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: readExtensionZipManifest, installExtensionZip, getInstalledPackage, readInstalledPackage, listInstalledPackages, clearInstalledPackageData, uninstallExtension, InstalledPackage.
+          - `manifest.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: isExtensionManifest, getManifestPackagePrefix, isSupportedExtensionApi.
+          - `types.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: ExtensionWidgetManifest, ExtensionManifest, DiscoveredExtension.
+          - `version.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: comparePackageVersions.
+        - **installation/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `Installation.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: Installation.
+        - **repositories/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `Repository.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: Repository.
+        - **storage/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `ModuleStorage.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: getModuleStorageSnapshot, setModuleStorageValue, removeModuleStorageValue, clearModuleStorage, ModuleStorage.
+        - **sync/** — Часть устаревшей вложенной копии web-проекта; не является канонической точкой внесения изменений.
+          - `BackupManager.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: createBackup, validateBackup, restoreBackup, BackupPackage, LifeOSBackup.
+          - `SyncTypes.ts` — TypeScript модуль: типы, бизнес-логика или сервис. Экспортируемые символы: SyncOperationType, SyncOperationStatus, SyncOperation, SyncEngine.
+      - `main.tsx` — React/TypeScript UI-компонент или экран.
+      - `vite-env.d.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+    - `index.html` — Файл конфигурации или вспомогательный ресурс.
+    - `package-lock.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, version, lockfileVersion, requires, packages.
+    - `package.json` — JSON конфигурация, метаданные или схема данных. Основные поля: name, version, private, type, workspaces, proxy, dependencies, scripts, eslintConfig, browserslist, devDependencies.
+    - `postcss.config.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+    - `tailwind.config.js` — JavaScript runtime, утилита или конфигурационный модуль.
+    - `tsconfig.json` — JSON конфигурация, метаданные или схема данных. Основные поля: compilerOptions, include.
+    - `vite.config.ts` — TypeScript модуль: типы, бизнес-логика или сервис.
+    - `yarn.lock` — Lock-файл зависимостей.
+  - `.gitignore` — Файл конфигурации или вспомогательный ресурс.
+  - `bash.txt` — Файл конфигурации или вспомогательный ресурс.
+  - `index.html` — HTML shell web-приложения.
+  - `package-lock.json` — Зафиксированное дерево npm зависимостей и workspace links.
+  - `package.json` — Корневая конфигурация npm workspace, зависимости и команды запуска/сборки.
+  - `postcss.config.cjs` — JavaScript runtime, утилита или конфигурационный модуль.
+  - `README.md` — Документация проекта или пакета.
+  - `tailwind.config.js` — JavaScript runtime, утилита или конфигурационный модуль.
+  - `tsconfig.json` — Правила компиляции и проверки TypeScript.
+  - `vite.config.ts` — Конфигурация Vite и React плагина.
+  - `yarn.lock` — Lock-файл зависимостей.

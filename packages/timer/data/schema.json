@@ -1,0 +1,22 @@
+{
+  "moduleId": "timer",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos.timer.data"
+    },
+    {
+      "type": "localStorage",
+      "key": "lifeos:timer:sessions"
+    },
+    {
+      "type": "localStorage",
+      "key": "lifeos:timer:activities"
+    },
+    {
+      "type": "localStorage",
+      "key": "lifeos:timer:pomodoro-settings"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "transport",
+  "name": "Транспорт",
+  "description": "Транспортные средства, пробег, обслуживание, ремонты и статистика.",
+  "icon": "🚗",
+  "color": "blue",
+  "version": "1.0.1",
+  "apiVersion": "1",
+  "entry": "index.tsx",
+  "widgetEntry": "components/TransportWidget.tsx",
+  "preinstalled": false,
+  "widgets": [
+    {
+      "id": "transport.vehicles",
+      "name": "Мой транспорт",
+      "entry": "components/TransportWidget.tsx"
+    },
+    {
+      "id": "transport.service",
+      "name": "Обслуживание",
+      "entry": "components/TransportWidget.tsx"
+    }
+  ],
+  "permissions": [
+    "storage",
+    "notifications",
+    "dashboard.widgets"
+  ],
+  "capabilities": {
+    "backup": {
+      "export": "exportData",
+      "import": "importData"
+    },
+    "data": {
+      "clear": "clearData"
+    }
+  },
+  "pageLayout": {
+    "inset": "standard"
+  }
+}

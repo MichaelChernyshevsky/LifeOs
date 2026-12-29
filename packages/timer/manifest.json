@@ -1,0 +1,40 @@
+{
+  "id": "timer",
+  "name": "Таймер",
+  "description": "Управление временем, Pomodoro и учёт занятий.",
+  "icon": "◷",
+  "color": "purple",
+  "version": "1.0.2",
+  "apiVersion": "1",
+  "entry": "index.tsx",
+  "widgetEntry": "components/TimerWidget.tsx",
+  "preinstalled": true,
+  "widgets": [
+    {
+      "id": "timer-widget",
+      "name": "Timer",
+      "entry": "index.js"
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "capabilities": {
+    "backup": {
+      "export": "exportData",
+      "import": "importData"
+    },
+    "data": {
+      "clear": "clearData"
+    },
+    "server": {
+      "save": "saveToServer",
+      "load": "loadFromServer",
+      "delete": "deleteFromServer",
+      "sync": "synchronize"
+    }
+  },
+  "pageLayout": {
+    "inset": "standard"
+  }
+}

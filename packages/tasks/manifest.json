@@ -1,0 +1,46 @@
+{
+  "id": "tasks",
+  "name": "Задачи",
+  "description": "Планирование задач, проектов, областей, сроков и повторений.",
+  "icon": "☑",
+  "color": "orange",
+  "version": "1.0.2",
+  "apiVersion": "1",
+  "entry": "index.tsx",
+  "widgetEntry": "components/TasksWidget.tsx",
+  "preinstalled": true,
+  "pageLayout": {
+    "inset": "none"
+  },
+  "widgets": [
+    {
+      "id": "tasks.today-count",
+      "name": "Задачи на сегодня",
+      "entry": "components/TasksWidget.tsx"
+    },
+    {
+      "id": "tasks.anytime-count",
+      "name": "Задачи без даты",
+      "entry": "components/TasksWidget.tsx"
+    },
+    {
+      "id": "tasks.habits-summary",
+      "name": "Статистика привычек",
+      "entry": "components/TasksWidget.tsx"
+    }
+  ],
+  "permissions": [
+    "storage",
+    "notifications",
+    "dashboard.widgets"
+  ],
+  "capabilities": {
+    "backup": {
+      "export": "exportData",
+      "import": "importData"
+    },
+    "data": {
+      "clear": "clearData"
+    }
+  }
+}

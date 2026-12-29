@@ -1,0 +1,11 @@
+{
+  "moduleId": "economy",
+  "version": 1,
+  "stores": [
+    {
+      "type": "localStorage",
+      "key": "lifeos:economy:data:v1",
+      "description": "Income, expenses, savings records, permanent payments and their recurrence frequency."
+    }
+  ]
+}

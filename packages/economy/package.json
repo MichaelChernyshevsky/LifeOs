@@ -1,0 +1,15 @@
+{
+  "name": "lifeos-economy",
+  "version": "1.0.7",
+  "private": true,
+  "type": "module",
+  "lifeos": {
+    "entry": "index.tsx",
+    "widgetEntry": "components/EconomyWidget.tsx",
+    "runtimeEntry": "runtime/index.js"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}
